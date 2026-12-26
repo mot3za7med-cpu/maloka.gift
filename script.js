@@ -4,7 +4,7 @@ const password = document.getElementById("password");
 const error = document.getElementById("error");
 
 function unlock() {
-  if (password.value.trim() === "23/6/2008") {
+ if (password.value.replace(/\D/g, "") === "2362008") {
     gate.classList.add("hidden");
     site.classList.remove("hidden");
     window.scrollTo({top: 0, behavior: "smooth"});
